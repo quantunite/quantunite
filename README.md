@@ -1,7 +1,6 @@
 # Amel Perez
 
-Attorney and veteran who ships software. I build the tools I need, and I learn
-whatever is blocking me.
+I build the software I need, and I learn whatever is blocking me.
 
 Almost everything here is private, so this page is the index.
 
