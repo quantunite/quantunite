@@ -10,7 +10,7 @@ Grants administration and workforce timekeeping for city government, built and
 owned through ATP Consulting LLC.
 
 - **Steward** - grants administration. Intake, eligibility, awards, reporting.
-- **Attest** - workforce and timekeeping. Ran live in a municipal environment.
+- **Attest** - workforce and timekeeping. Shifts, hours, approvals, payroll export.
 - **muni-kernel** - the reusable engines underneath both, extracted so the next
   city does not start from zero.
 
