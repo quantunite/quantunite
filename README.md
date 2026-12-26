@@ -1,52 +1,24 @@
 # Amel Perez
 
-I build the software I need, and I learn whatever is blocking me.
+I've spent my life on both sides of the counter. Now I build what sits between them.
+
+Founder of [ATP Consulting](https://atpconsultancy.com). Co-Founder & CEO of [Aeon Technologies](https://aeontechnologies.io). Army veteran.
 
 Almost everything here is private, so this page is the index.
 
-### Municipal software
+### What I build
 
-Grants administration and workforce timekeeping for city government, built and
-owned through ATP Consulting LLC.
-
-- **Steward** - grants administration. Intake, eligibility, awards, reporting.
-- **Attest** - workforce and timekeeping. Shifts, hours, approvals, payroll export.
-- **muni-kernel** - the reusable engines underneath both, extracted so the next
-  city does not start from zero.
-
-### Solar sales infrastructure
-
-A field sales platform for a residential solar operation. Reps working doors,
-real appointments, real commissions, real money moving through it. Multi-tenant,
-row-level security, built to survive people using it badly on a phone in a
-driveway.
-
-### AI infrastructure
-
-- **open-brain** - a semantic memory store on Supabase and pgvector, served over
-  MCP. Namespace-scoped access with revocable keys.
-- **open-engine** - a cross-project task queue with receipts. The one rule is
-  that done means deployed and proven, never just written.
-- **Luzina** - a fully local LLM and RAG stack with a web chat UI and an
-  auto-categorising inbox.
-
-### Other things I needed to exist
-
-- **Emigrando Forms** - automated intake and processing for immigration filings.
-- **twisty** - a Discord bot doing match parsing, card generation and roster art.
-- A Discord copy-trade bot with a validator, an equity cap and a full audit
-  trail.
+- **[Solar 360](https://solar360.io)** - I built the first one. Now I run trust and verification there. The installer is checked before you ever have to do it, and nobody pays to be listed.
+- **[CivicScribe](https://civicscribe.us)** - public meetings recorded, written down and searchable. Built at ATP Consulting for cities and towns.
+- **[Tierna](https://tierna.org)** - built at ATP Consulting to help independent landlords keep their books.
+- **NoctemOS** - how I run my companies from a pair of glasses.
 
 ### How I work
 
-Nothing counts until it is proven. A commit is not a receipt, a green build is
-not a receipt, and "it should work" is not a receipt. A URL somebody else can
-open is a receipt. That standard is written into my task queue on purpose,
-because I will otherwise lie to myself about what is finished.
+I find a problem, look for the path, and take out as much friction as I can. Then I keep the method, so it works the second time without me.
 
-I also do not hire a capability I can absorb. I learned to edit video in a night
-because I needed the video sooner than I could find an editor.
+Nothing counts until it is proven. A commit is not a receipt, a green build is not a receipt, and "it should work" is not a receipt. A URL somebody else can open is a receipt.
 
 ### Elsewhere
 
-[amelperez.com](https://amelperez.com)
+[amelperez.com](https://amelperez.com) | [About me, with photos](https://amelperez.com/about) | [LinkedIn](https://www.linkedin.com/in/amel-perez)
